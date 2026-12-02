@@ -1,0 +1,10 @@
+# Private career notes and source material — never publish with the portfolio.
+career-feed/
+
+# Local tooling files.
+node_modules/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+
